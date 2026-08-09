@@ -61,7 +61,7 @@ export const siteConfig: SiteConfig = {
 	},
 
 	bangumi: {
-		userId: "Rou_Guang", // 在此处设置你的Bangumi用户ID，可以设置为 "sai" 测试
+		userId: "1202773", // 在此处设置你的Bangumi用户ID，可以设置为 "sai" 测试
 		fetchOnDev: false, // 是否在开发环境下获取 Bangumi 数据（默认 false），获取前先执行 pnpm build 构建 json 文件
 	},
 
@@ -100,20 +100,11 @@ export const siteConfig: SiteConfig = {
 		// 支持单张图片或图片数组，当数组长度 > 1 时自动启用轮播
 		src: {
 			desktop: [
-				"/assets/desktop-banner/oso.webp",
-				"/assets/desktop-banner/lufi.webp",
-				"/assets/desktop-banner/jingliu.webp",
-				"/assets/desktop-banner/saino.webp",
-				"/assets/desktop-banner/moganna.webp",
-				"/assets/desktop-banner/elden.webp",
+				"/assets/desktop-banner/elsb.webp",
 			], // 桌面横幅图片
 			mobile: [
-				"/assets/desktop-banner/oso.webp",
-				"/assets/desktop-banner/lufi.webp",
-				"/assets/desktop-banner/jingliu.webp",
-				"/assets/desktop-banner/saino.webp",
-				"/assets/desktop-banner/moganna.webp",
-				"/assets/desktop-banner/elden.webp",
+				"/assets/desktop-banner/elsb.webp",
+
 			], // 移动横幅图片
 		}, // 使用本地横幅图片
 
@@ -141,22 +132,16 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true, // 在主页显示自定义文本
-			title: "The Secret Garden", // 主页横幅主标题
+			title: "FAN's Garden", // 主页横幅主标题
 
 			subtitle: [
-				"人生如逆旅，我亦是行人",
-				"虽陷方寸境，一跃天地宽",
-				"好风凭借力，送我上青云",
-				"手提玉剑斥千军，昔日锦鲤化金龙",
-				"小舟从此逝，江海寄余生",
-				"待得惊雷起，腾云跃井时",
+				"雨一直下",
 			],
 			typewriter: {
 				enable: true, // 启用副标题打字机效果
-
 				speed: 300, // 打字速度（毫秒）
 				deleteSpeed: 80, // 删除速度（毫秒）
-				pauseTime: 4000, // 完全显示后的暂停时间（毫秒）
+				pauseTime: 4000000, // 完全显示后的暂停时间（毫秒）
 			},
 		},
 
@@ -213,20 +198,10 @@ export const siteConfig: SiteConfig = {
 export const fullscreenWallpaperConfig: FullscreenWallpaperConfig = {
 	src: {
 		desktop: [
-			"/assets/desktop-banner/oso.webp",
-			"/assets/desktop-banner/lufi.webp",
-			"/assets/desktop-banner/jingliu.webp",
-			"/assets/desktop-banner/saino.webp",
-			"/assets/desktop-banner/moganna.webp",
-			"/assets/desktop-banner/elden.webp",
+			"/assets/desktop-banner/elsb.webp",
 		], // 桌面横幅图片
 		mobile: [
-			"/assets/desktop-banner/oso.webp",
-			"/assets/desktop-banner/lufi.webp",
-			"/assets/desktop-banner/jingliu.webp",
-			"/assets/desktop-banner/saino.webp",
-			"/assets/desktop-banner/moganna.webp",
-			"/assets/desktop-banner/elden.webp",
+			"/assets/desktop-banner/elsb.webp",
 		], // 移动横幅图片
 	}, // 使用本地横幅图片
 	position: "center", // 壁纸位置，等同于 object-position
