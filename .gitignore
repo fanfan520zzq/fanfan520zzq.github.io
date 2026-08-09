@@ -21,6 +21,9 @@ pnpm-debug.log*
 /content/
 *.backup
 
+# local-only posts (never push)
+src/content/posts/letter.md
+
 # Large zip files
 *.zip
 
