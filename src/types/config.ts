@@ -184,14 +184,9 @@ export type Favicon = {
 export enum LinkPreset {
 	Home = 0,
 	Archive = 1,
-	About = 2,
-	Friends = 3,
-	Anime = 4,
-	Diary = 5,
-	Albums = 6,
-	Projects = 7,
-	Skills = 8,
-	Timeline = 9,
+	Anime = 2,
+	Diary = 3,
+	Albums = 4,
 }
 
 export type NavBarLink = {
